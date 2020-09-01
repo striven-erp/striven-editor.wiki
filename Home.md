@@ -13,5 +13,5 @@
 <p align="center">
     <strong>Supports Firefox, Edge, Safari, and Chrome</strong>
     <br />
-    ✌ <a href="#vue-component">Vue</a> | 🥋 <a href="#knockout-binding">Knockout</a>
+    ✌ <a href="./vue-component">Vue</a> | 🥋 <a href="./knockout-binding">Knockout</a>
 </p>
