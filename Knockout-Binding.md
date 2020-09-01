@@ -11,8 +11,6 @@ new KoStrivenEditor(ko);
 <div data-bind="striveneditor: editorConfig" />
 ```
 
-## Using the Binding
-
 ```js
 
 function ViewModel() {
