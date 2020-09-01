@@ -51,3 +51,17 @@ Pass the ```metaUrl``` to the editor.
 ```js
 this.editor = new StrivenEditor(this.$refs.editor, { metaUrl: 'http://localhost:4200/meta' })
 ```
+
+## Testing with Image Extraction
+
+Start the metadata server.
+
+```sh
+$ node demo-server/image-server
+```
+
+Pass the ```imageUrl``` to the editor.
+
+```js
+this.editor = new StrivenEditor(this.$refs.editor, { imageUrl: 'http://localhost:4200/image' })
+```
