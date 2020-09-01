@@ -24,11 +24,22 @@ Initialize ```@striven-erp/striven-editor``` symlink.
 $ npm link
 ```
 
+### Developing Locally
+
 Symlink ```@striven-erp/striven-editor``` in the development environment.
 
 ```sh
-$ npm link @striven-erp/striven-editor
+$ cd demo && npm link @striven-erp/striven-editor
 ```
+
+### Striven Development
+
+For Striven Developers, you cna synlink ```@striven-erp/striven-editor``` in your local portal environment.
+
+```sh
+$ cd Portal.Tenant && npm link @striven-erp/striven-editor
+```
+
 
 ## Start Development Server
 
