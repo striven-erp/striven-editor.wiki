@@ -2,8 +2,8 @@
 
 ### Before Publish
 
-* [] Ensure remote ```origin``` is set to ```@striven-erp/striven-editor``` repository
-* [] All changes are committed and pushed to ```origin/dev``` branch
+* Ensure remote ```origin``` is set to ```@striven-erp/striven-editor``` repository
+* All changes are committed and pushed to ```origin/dev``` branch
 
 ### Publishing to NPM
 
