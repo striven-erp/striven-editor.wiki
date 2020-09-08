@@ -4,20 +4,18 @@
 
 * Ensure remote ```origin``` is set to ```@striven-erp/striven-editor``` repository
 * All changes are committed and pushed to ```origin/dev``` branch
+* Update version in ```package.json``` to appropriate version
 
 ### Publishing to NPM
 
-To update the package, run the following script:
+Merge ```dev``` branch into the ```master``` branch.
 
 ```sh
-$ npm run publish
+$ git checkout master && git merge dev
 ```
 
-The following will happen:
+Run ```npm``` publish command.
 
-1. Switch to ```master``` branch
-2. Pull ```origin/master``` and merge ```dev``` branch
-3. Push changes to ```origin/master``` to update the ```@striven-erp/striven-editor``` repository
-4. Run ```build``` script to build editor for production
-5. Publish npm module
-6. Switch back to ```dev``` branch
+```sh
+$ npm publish --access=public
+```
