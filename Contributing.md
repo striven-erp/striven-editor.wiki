@@ -34,7 +34,7 @@ $ cd demo && npm link @striven-erp/striven-editor
 
 ### Striven Development
 
-For **Striven Developers**, you cna synlink ```@striven-erp/striven-editor``` in your local portal environment.
+For **Striven Developers**, you can synlink ```@striven-erp/striven-editor``` in your local portal environment.
 
 ```sh
 $ cd Portal.Tenant && npm link @striven-erp/striven-editor
