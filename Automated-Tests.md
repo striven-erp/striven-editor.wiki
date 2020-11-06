@@ -4,7 +4,7 @@ The Striven Editor utilizes [mocha](https://mochajs.org/) for testing and [chai]
 * Unit Testing
 * Quality Assurance
 
-**Note:** When developing the editor via the demo, you can choose to only have certain categories of test run by appending the category to the url. For example, using ```http://localhost:8080?grep=Internal%20Tests``` will only run the internal testing which should not limit performance.
+**Note:** When developing the editor via the demo, you can choose to only have certain categories of tests be run by appending the category to the url. For example, using ```http://localhost:8080?grep=Internal%20Tests``` will only run the internal testing which should not limit performance.
 
 ## Internal Testing
 
